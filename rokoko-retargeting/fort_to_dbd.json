@@ -1,0 +1,171 @@
+{
+    "rokoko_custom_names": true,
+    "version": 1,
+    "bones": {
+        "hip": [
+            "joint_pelvis_01"
+        ],
+        "spine": [
+            "joint_torsoa_01",
+            "joint_torsob_01",
+            "joint_torsoc_01"
+        ],
+        "neck": [
+            "joint_necka_01"
+        ],
+        "head": [
+            "joint_head_01"
+        ],
+        "leftShoulder": [
+            "joint_claviclelt_01"
+        ],
+        "rightShoulder": [
+            "joint_claviclert_01"
+        ],
+        "leftUpperArm": [
+            "joint_shoulderlt_01"
+        ],
+        "rightUpperArm": [
+            "joint_shoulderrt_01"
+        ],
+        "leftLowerArm": [
+            "joint_elbowlt_01"
+        ],
+        "rightLowerArm": [
+            "joint_elbowrt_01"
+        ],
+        "leftHand": [
+            "joint_handlt_01"
+        ],
+        "rightHand": [
+            "joint_handrt_01"
+        ],
+        "leftUpLeg": [
+            "joint_hiplt_01"
+        ],
+        "rightUpLeg": [
+            "joint_hiprt_01"
+        ],
+        "leftLeg": [
+            "joint_kneelt_01"
+        ],
+        "rightLeg": [
+            "joint_kneert_01"
+        ],
+        "leftFoot": [
+            "joint_footlt_01"
+        ],
+        "rightFoot": [
+            "joint_footrt_01"
+        ],
+        "leftToe": [
+            "joint_toelt_01"
+        ],
+        "rightToe": [
+            "joint_toert_01"
+        ],
+        "leftThumbProximal": [
+            "joint_thumbalt_01"
+        ],
+        "rightThumbProximal": [
+            "joint_thumbart_01"
+        ],
+        "leftThumbMedial": [
+            "joint_thumbblt_01"
+        ],
+        "rightThumbMedial": [
+            "joint_thumbbrt_01"
+        ],
+        "leftThumbDistal": [
+            "joint_thumbclt_01"
+        ],
+        "rightThumbDistal": [
+            "joint_thumbcrt_01"
+        ],
+        "leftIndexProximal": [
+            "joint_indexalt_01"
+        ],
+        "rightIndexProximal": [
+            "joint_indexart_01"
+        ],
+        "leftIndexMedial": [
+            "joint_indexblt_01"
+        ],
+        "rightIndexMedial": [
+            "joint_indexbrt_01"
+        ],
+        "leftIndexDistal": [
+            "joint_indexclt_01"
+        ],
+        "rightIndexDistal": [
+            "joint_indexcrt_01"
+        ],
+        "leftMiddleProximal": [
+            "joint_fingeralt_01"
+        ],
+        "rightMiddleProximal": [
+            "joint_fingerart_01"
+        ],
+        "leftMiddleMedial": [
+            "joint_fingerblt_01"
+        ],
+        "rightMiddleMedial": [
+            "joint_fingerbrt_01"
+        ],
+        "leftMiddleDistal": [
+            "joint_fingerclt_01"
+        ],
+        "rightMiddleDistal": [
+            "joint_fingercrt_01"
+        ],
+        "leftRingProximal": [
+            "joint_ringalt_01"
+        ],
+        "rightRingProximal": [
+            "joint_ringart_01"
+        ],
+        "leftRingMedial": [
+            "joint_ringblt_01"
+        ],
+        "rightRingMedial": [
+            "joint_ringbrt_01"
+        ],
+        "leftRingDistal": [
+            "joint_ringclt_01"
+        ],
+        "rightRingDistal": [
+            "joint_ringcrt_01"
+        ],
+        "leftLittleProximal": [
+            "joint_pinkyalt_01"
+        ],
+        "rightLittleProximal": [
+            "joint_pinkyart_01"
+        ],
+        "leftLittleMedial": [
+            "joint_pinkyblt_01"
+        ],
+        "rightLittleMedial": [
+            "joint_pinkybrt_01"
+        ],
+        "leftLittleDistal": [
+            "joint_pinkyclt_01"
+        ],
+        "rightLittleDistal": [
+            "joint_pinkycrt_01"
+        ],
+        "custom_bone_root": [
+            "root",
+            "joint_char"
+        ],
+        "custom_bone_weapon_l": [
+            "weapon_l",
+            "joint_weaponlt_01"
+        ],
+        "custom_bone_weapon_r": [
+            "weapon_r",
+            "joint_weaponrt_01"
+        ]
+    },
+    "shapes": {}
+}
